@@ -1,0 +1,1371 @@
+{
+  "fontes": [
+    "https://github.com/kihashi/stardew_community_checklist (MIT) - itens, quantidades, estações e locais",
+    "https://github.com/chiefpansancolt/stardew-valley-data (MIT) - recompensas e sprites",
+    "https://stardewvalleywiki.com/Bundles - referência"
+  ],
+  "pacotes": [
+    {
+      "nome": "Spring Foraging Bundle",
+      "categoria": "crafts_room",
+      "ordem": 1,
+      "descricao": "Pacote da Sala de Artesanato.",
+      "recompensa": "Spring Seeds (30)",
+      "imagem": "spring-foraging-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Wild Horseradish",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera",
+          "localizacao": "Coleta na natureza durante a primavera.",
+          "imagem": "wild-horseradish.png"
+        },
+        {
+          "nome": "Daffodil",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera",
+          "localizacao": "Coleta na natureza durante a primavera. Vendido no Pierre durante a Dança das Flores.",
+          "imagem": "daffodil.png"
+        },
+        {
+          "nome": "Leek",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera",
+          "localizacao": "Coleta na natureza durante a primavera.",
+          "imagem": "leek.png"
+        },
+        {
+          "nome": "Dandelion",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera",
+          "localizacao": "Coleta na natureza durante a primavera. Vendido no Pierre durante a Dança das Flores.",
+          "imagem": "dandelion.png"
+        }
+      ]
+    },
+    {
+      "nome": "Summer Foraging Bundle",
+      "categoria": "crafts_room",
+      "ordem": 2,
+      "descricao": "Pacote da Sala de Artesanato.",
+      "recompensa": "Summer Seeds (30)",
+      "imagem": "summer-foraging-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Grape",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão, Outono",
+          "localizacao": "Coleta na natureza durante o verão.",
+          "imagem": "grape.png"
+        },
+        {
+          "nome": "Spice Berry",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Coleta na natureza durante o verão.",
+          "imagem": "spice-berry.png"
+        },
+        {
+          "nome": "Sweet Pea",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Coleta na natureza durante o verão.",
+          "imagem": "sweet-pea.png"
+        }
+      ]
+    },
+    {
+      "nome": "Fall Foraging Bundle",
+      "categoria": "crafts_room",
+      "ordem": 3,
+      "descricao": "Pacote da Sala de Artesanato.",
+      "recompensa": "Fall Seeds (30)",
+      "imagem": "fall-foraging-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Common Mushroom",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Coleta na natureza durante o outono ou na caverna da fazenda (opção cogumelos).",
+          "imagem": "common-mushroom.png"
+        },
+        {
+          "nome": "Wild Plum",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Coleta na natureza durante o outono.",
+          "imagem": "wild-plum.png"
+        },
+        {
+          "nome": "Hazelnut",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Coleta na natureza durante o outono.",
+          "imagem": "hazelnut.png"
+        },
+        {
+          "nome": "Blackberry",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Coleta na natureza durante o outono.",
+          "imagem": "blackberry.png"
+        }
+      ]
+    },
+    {
+      "nome": "Winter Foraging Bundle",
+      "categoria": "crafts_room",
+      "ordem": 4,
+      "descricao": "Pacote da Sala de Artesanato.",
+      "recompensa": "Winter Seeds (30)",
+      "imagem": "winter-foraging-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Winter Root",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Coleta no inverno (cavando com a enxada) ou derrubado por slimes nos níveis 41-79 das Minas.",
+          "imagem": "winter-root.png"
+        },
+        {
+          "nome": "Crystal Fruit",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Coleta na natureza durante o inverno ou derrubado por espíritos de carvão nos níveis 41-79 das Minas.",
+          "imagem": "crystal-fruit.png"
+        },
+        {
+          "nome": "Snow Yam",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Inverno",
+          "localizacao": "Coleta no inverno, cavando com a enxada fora da fazenda.",
+          "imagem": "snow-yam.png"
+        },
+        {
+          "nome": "Crocus",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Inverno",
+          "localizacao": "Coleta na natureza durante o inverno.",
+          "imagem": "crocus.png"
+        }
+      ]
+    },
+    {
+      "nome": "Construction Bundle",
+      "categoria": "crafts_room",
+      "ordem": 5,
+      "descricao": "Pacote da Sala de Artesanato.",
+      "recompensa": "Charcoal Kiln",
+      "imagem": "construction-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Wood",
+          "quantidade": 99,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Cortando árvores ou galhos com o machado.",
+          "imagem": "wood.png"
+        },
+        {
+          "nome": "Wood",
+          "quantidade": 99,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Cortando árvores ou galhos com o machado.",
+          "imagem": "wood.png"
+        },
+        {
+          "nome": "Stone",
+          "quantidade": 99,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Quebrando pedras com a picareta.",
+          "imagem": "stone.png"
+        },
+        {
+          "nome": "Hardwood",
+          "quantidade": 10,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Cortando tocos grandes com machado melhorado. Também em caixas nas Minas.",
+          "imagem": "hardwood.png"
+        }
+      ]
+    },
+    {
+      "nome": "Exotic Foraging Bundle",
+      "categoria": "crafts_room",
+      "ordem": 6,
+      "descricao": "Pacote da Sala de Artesanato.",
+      "recompensa": "Autumn's Bounty (5)",
+      "imagem": "exotic-foraging-bundle.png",
+      "itens_necessarios": 5,
+      "itens": [
+        {
+          "nome": "Coconut",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Encontrado no Deserto Calico.",
+          "imagem": "coconut.png"
+        },
+        {
+          "nome": "Cactus Fruit",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Encontrado no Deserto Calico.",
+          "imagem": "cactus-fruit.png"
+        },
+        {
+          "nome": "Cave Carrot",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Em caixas nas Minas ou cavando com a enxada no solo das Minas.",
+          "imagem": "cave-carrot.png"
+        },
+        {
+          "nome": "Red Mushroom",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Nas Minas ou na caverna da fazenda (opção cogumelos).",
+          "imagem": "red-mushroom.png"
+        },
+        {
+          "nome": "Purple Mushroom",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Nas Minas ou na caverna da fazenda (opção cogumelos).",
+          "imagem": "purple-mushroom.png"
+        },
+        {
+          "nome": "Maple Syrup",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Extraído de bordos (maple) com um Tapper.",
+          "imagem": "maple-syrup.png"
+        },
+        {
+          "nome": "Oak Resin",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Extraída de carvalhos (oak) com um Tapper.",
+          "imagem": "oak-resin.png"
+        },
+        {
+          "nome": "Pine Tar",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Extraído de pinheiros (pine) com um Tapper.",
+          "imagem": "pine-tar.png"
+        },
+        {
+          "nome": "Morel",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Na caverna da fazenda (opção cogumelos).",
+          "imagem": "morel.png"
+        }
+      ]
+    },
+    {
+      "nome": "Spring Crops Bundle",
+      "categoria": "pantry",
+      "ordem": 7,
+      "descricao": "Pacote da Despensa.",
+      "recompensa": "Speed-Gro (20)",
+      "imagem": "spring-crops-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Parsnip",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera",
+          "localizacao": "Plantação de primavera.",
+          "imagem": "parsnip.png"
+        },
+        {
+          "nome": "Green Bean",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera",
+          "localizacao": "Plantação de primavera.",
+          "imagem": "green-bean.png"
+        },
+        {
+          "nome": "Cauliflower",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera",
+          "localizacao": "Plantação de primavera.",
+          "imagem": "cauliflower.png"
+        },
+        {
+          "nome": "Potato",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera",
+          "localizacao": "Plantação de primavera.",
+          "imagem": "potato.png"
+        }
+      ]
+    },
+    {
+      "nome": "Summer Crops Bundle",
+      "categoria": "pantry",
+      "ordem": 8,
+      "descricao": "Pacote da Despensa.",
+      "recompensa": "Quality Sprinkler",
+      "imagem": "summer-crops-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Tomato",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Plantação de verão.",
+          "imagem": "tomato.png"
+        },
+        {
+          "nome": "Hot Pepper",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Plantação de verão.",
+          "imagem": "hot-pepper.png"
+        },
+        {
+          "nome": "Blueberry",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Plantação de verão.",
+          "imagem": "blueberry.png"
+        },
+        {
+          "nome": "Melon",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Plantação de verão.",
+          "imagem": "melon.png"
+        }
+      ]
+    },
+    {
+      "nome": "Fall Crops Bundle",
+      "categoria": "pantry",
+      "ordem": 9,
+      "descricao": "Pacote da Despensa.",
+      "recompensa": "Bee House",
+      "imagem": "fall-crops-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Corn",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão, Outono",
+          "localizacao": "Plantação de verão e outono.",
+          "imagem": "corn.png"
+        },
+        {
+          "nome": "Eggplant",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Plantação de outono.",
+          "imagem": "eggplant.png"
+        },
+        {
+          "nome": "Pumpkin",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Plantação de outono.",
+          "imagem": "pumpkin.png"
+        },
+        {
+          "nome": "Yam",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Plantação de outono.",
+          "imagem": "yam.png"
+        }
+      ]
+    },
+    {
+      "nome": "Quality Crops Bundle",
+      "categoria": "pantry",
+      "ordem": 10,
+      "descricao": "Pacote da Despensa.",
+      "recompensa": "Preserves Jar",
+      "imagem": "quality-crops-bundle.png",
+      "itens_necessarios": 3,
+      "itens": [
+        {
+          "nome": "Parsnip",
+          "quantidade": 5,
+          "qualidade": "ouro",
+          "estacao": "Primavera",
+          "localizacao": "Plantação de primavera.",
+          "imagem": "parsnip.png"
+        },
+        {
+          "nome": "Melon",
+          "quantidade": 5,
+          "qualidade": "ouro",
+          "estacao": "Verão",
+          "localizacao": "Plantação de verão.",
+          "imagem": "melon.png"
+        },
+        {
+          "nome": "Pumpkin",
+          "quantidade": 5,
+          "qualidade": "ouro",
+          "estacao": "Outono",
+          "localizacao": "Plantação de outono.",
+          "imagem": "pumpkin.png"
+        },
+        {
+          "nome": "Corn",
+          "quantidade": 5,
+          "qualidade": "ouro",
+          "estacao": "Verão, Outono",
+          "localizacao": "Plantação de verão e outono.",
+          "imagem": "corn.png"
+        }
+      ]
+    },
+    {
+      "nome": "Animal Bundle",
+      "categoria": "pantry",
+      "ordem": 11,
+      "descricao": "Pacote da Despensa.",
+      "recompensa": "Cheese Press",
+      "imagem": "animal-bundle.png",
+      "itens_necessarios": 5,
+      "itens": [
+        {
+          "nome": "Large Milk",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Vacas.",
+          "imagem": "large-milk.png"
+        },
+        {
+          "nome": "Large Brown Egg",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Galinhas.",
+          "imagem": "large-brown-egg.png"
+        },
+        {
+          "nome": "Large Egg",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Galinhas.",
+          "imagem": "large-egg.png"
+        },
+        {
+          "nome": "Large Goat Milk",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Cabras.",
+          "imagem": "large-goat-milk.png"
+        },
+        {
+          "nome": "Wool",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Ovelhas e coelhos.",
+          "imagem": "wool.png"
+        },
+        {
+          "nome": "Duck Egg",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Patos.",
+          "imagem": "duck-egg.png"
+        }
+      ]
+    },
+    {
+      "nome": "Artisan Bundle",
+      "categoria": "pantry",
+      "ordem": 12,
+      "descricao": "Pacote da Despensa.",
+      "recompensa": "Keg",
+      "imagem": "artisan-bundle.png",
+      "itens_necessarios": 6,
+      "itens": [
+        {
+          "nome": "Truffle Oil",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera, Verão, Outono",
+          "localizacao": "Feito com Trufas na Oil Maker.",
+          "imagem": "truffle-oil.png"
+        },
+        {
+          "nome": "Cloth",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Feito com Lã no Loom. Raramente obtido reciclando Soggy Newspaper.",
+          "imagem": "cloth.png"
+        },
+        {
+          "nome": "Goat Cheese",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Feito com Leite de Cabra na Cheese Press.",
+          "imagem": "goat-cheese.png"
+        },
+        {
+          "nome": "Cheese",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Feito com Leite de Vaca na Cheese Press.",
+          "imagem": "cheese.png"
+        },
+        {
+          "nome": "Honey",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera, Verão, Outono",
+          "localizacao": "Produzido por abelhas na Bee House.",
+          "imagem": "honey.png"
+        },
+        {
+          "nome": "Jelly",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Feita com qualquer fruta no Preserves Jar.",
+          "imagem": "jelly.png"
+        },
+        {
+          "nome": "Apple",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Colhida de macieiras durante o outono.",
+          "imagem": "apple.png"
+        },
+        {
+          "nome": "Apricot",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera",
+          "localizacao": "Colhido de damasqueiros durante a primavera.",
+          "imagem": "apricot.png"
+        },
+        {
+          "nome": "Orange",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Colhida de laranjeiras no verão ou na caverna da fazenda (opção frutas).",
+          "imagem": "orange.png"
+        },
+        {
+          "nome": "Peach",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Colhido de pessegueiros durante o verão.",
+          "imagem": "peach.png"
+        },
+        {
+          "nome": "Pomegranate",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Colhida de romãzeiras durante o outono.",
+          "imagem": "pomegranate.png"
+        },
+        {
+          "nome": "Cherry",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Colhida de cerejeiras na primavera ou na caverna da fazenda (opção frutas).",
+          "imagem": "cherry.png"
+        }
+      ]
+    },
+    {
+      "nome": "River Fish Bundle",
+      "categoria": "fish_tank",
+      "ordem": 13,
+      "descricao": "Pacote do Aquário.",
+      "recompensa": "Deluxe Bait (30)",
+      "imagem": "river-fish-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Sunfish",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera, Verão",
+          "localizacao": "Rios, de dia, primavera e verão.",
+          "imagem": "sunfish.png"
+        },
+        {
+          "nome": "Catfish",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera, Outono",
+          "localizacao": "Rios, qualquer horário, primavera e outono. Só com chuva.",
+          "imagem": "catfish.png"
+        },
+        {
+          "nome": "Shad",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera, Verão, Outono",
+          "localizacao": "Rios, de dia, primavera, verão e outono. Só com chuva.",
+          "imagem": "shad.png"
+        },
+        {
+          "nome": "Tiger Trout",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono, Inverno",
+          "localizacao": "Rios, de dia (início da tarde), outono e inverno.",
+          "imagem": "tiger-trout.png"
+        }
+      ]
+    },
+    {
+      "nome": "Lake Fish Bundle",
+      "categoria": "fish_tank",
+      "ordem": 14,
+      "descricao": "Pacote do Aquário.",
+      "recompensa": "Dressed Spinner",
+      "imagem": "lake-fish-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Largemouth Bass",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Lagos, de dia, todas as estações.",
+          "imagem": "largemouth-bass.png"
+        },
+        {
+          "nome": "Carp",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Lagos, qualquer horário, todas as estações.",
+          "imagem": "carp.png"
+        },
+        {
+          "nome": "Bullhead",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Lagos, qualquer horário, todas as estações.",
+          "imagem": "bullhead.png"
+        },
+        {
+          "nome": "Sturgeon",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão, Inverno",
+          "localizacao": "Lagos, de dia, verão e inverno.",
+          "imagem": "sturgeon.png"
+        }
+      ]
+    },
+    {
+      "nome": "Ocean Fish Bundle",
+      "categoria": "fish_tank",
+      "ordem": 15,
+      "descricao": "Pacote do Aquário.",
+      "recompensa": "Warp Totem: Beach (5)",
+      "imagem": "ocean-fish-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Sardine",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera, Outono, Inverno",
+          "localizacao": "Oceano, de dia, primavera, outono e inverno.",
+          "imagem": "sardine.png"
+        },
+        {
+          "nome": "Tuna",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão, Inverno",
+          "localizacao": "Oceano, de dia, verão e inverno.",
+          "imagem": "tuna.png"
+        },
+        {
+          "nome": "Red Snapper",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão, Outono",
+          "localizacao": "Oceano, de dia, verão e outono. Só com chuva.",
+          "imagem": "red-snapper.png"
+        },
+        {
+          "nome": "Tilapia",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão, Outono",
+          "localizacao": "Oceano, de dia, verão e outono.",
+          "imagem": "tilapia.png"
+        }
+      ]
+    },
+    {
+      "nome": "Night Fishing Bundle",
+      "categoria": "fish_tank",
+      "ordem": 16,
+      "descricao": "Pacote do Aquário.",
+      "recompensa": "Glow Ring",
+      "imagem": "night-fishing-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Walleye",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono, Inverno",
+          "localizacao": "Rios, à noite, outono e inverno. Só com chuva.",
+          "imagem": "walleye.png"
+        },
+        {
+          "nome": "Bream",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Rios, à noite, todas as estações.",
+          "imagem": "bream.png"
+        },
+        {
+          "nome": "Eel",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera, Outono",
+          "localizacao": "Oceano, à noite, primavera e outono. Só com chuva.",
+          "imagem": "eel.png"
+        }
+      ]
+    },
+    {
+      "nome": "Crab Pot Bundle",
+      "categoria": "fish_tank",
+      "ordem": 17,
+      "descricao": "Pacote do Aquário.",
+      "recompensa": "Crab Pot (3)",
+      "imagem": "crab-pot-bundle.png",
+      "itens_necessarios": 5,
+      "itens": [
+        {
+          "nome": "Lobster",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Covo (Crab Pot) no oceano.",
+          "imagem": "lobster.png"
+        },
+        {
+          "nome": "Crayfish",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Covo (Crab Pot) em rios, qualquer estação.",
+          "imagem": "crayfish.png"
+        },
+        {
+          "nome": "Crab",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Covo (Crab Pot). Também derrubado por caranguejos-ermitões nas Minas.",
+          "imagem": "crab.png"
+        },
+        {
+          "nome": "Cockle",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Covo (Crab Pot). Também coletado em áreas de areia.",
+          "imagem": "cockle.png"
+        },
+        {
+          "nome": "Mussel",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Covo (Crab Pot). Também coletado em áreas de areia.",
+          "imagem": "mussel.png"
+        },
+        {
+          "nome": "Shrimp",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Covo (Crab Pot) no oceano.",
+          "imagem": "shrimp.png"
+        },
+        {
+          "nome": "Snail",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Covo (Crab Pot) em água doce.",
+          "imagem": "snail.png"
+        },
+        {
+          "nome": "Periwinkle",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Covo (Crab Pot) em água doce.",
+          "imagem": "periwinkle.png"
+        },
+        {
+          "nome": "Oyster",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Covo (Crab Pot). Também coletado em áreas de areia.",
+          "imagem": "oyster.png"
+        },
+        {
+          "nome": "Clam",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Covo (Crab Pot). Também coletado em áreas de areia.",
+          "imagem": "clam.png"
+        }
+      ]
+    },
+    {
+      "nome": "Specialty Fish Bundle",
+      "categoria": "fish_tank",
+      "ordem": 18,
+      "descricao": "Pacote do Aquário.",
+      "recompensa": "Dish O' The Sea (5)",
+      "imagem": "specialty-fish-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Pufferfish",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Oceano, início da tarde, verão. Também vendido no Carrinho Viajante.",
+          "imagem": "pufferfish.png"
+        },
+        {
+          "nome": "Ghostfish",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Lagos das Minas, qualquer horário. Também derrubado por Fantasmas.",
+          "imagem": "ghostfish.png"
+        },
+        {
+          "nome": "Sandfish",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Lago do Deserto Calico. Também vendido no Carrinho Viajante.",
+          "imagem": "sandfish.png"
+        },
+        {
+          "nome": "Woodskip",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Floresta Secreta, qualquer horário. Também vendido no Carrinho Viajante.",
+          "imagem": "woodskip.png"
+        }
+      ]
+    },
+    {
+      "nome": "Blacksmith's Bundle",
+      "categoria": "boiler_room",
+      "ordem": 19,
+      "descricao": "Pacote da Sala da Caldeira.",
+      "recompensa": "Furnace",
+      "imagem": "blacksmiths-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Copper Bar",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Fundindo minério de cobre na Fornalha.",
+          "imagem": "copper-bar.png"
+        },
+        {
+          "nome": "Iron Bar",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Fundindo minério de ferro na Fornalha.",
+          "imagem": "iron-bar.png"
+        },
+        {
+          "nome": "Gold Bar",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Fundindo minério de ouro na Fornalha.",
+          "imagem": "gold-bar.png"
+        }
+      ]
+    },
+    {
+      "nome": "Geologist's Bundle",
+      "categoria": "boiler_room",
+      "ordem": 20,
+      "descricao": "Pacote da Sala da Caldeira.",
+      "recompensa": "Omni Geode (5)",
+      "imagem": "geologists-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Quartz",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Em todos os níveis das Minas e em geodos.",
+          "imagem": "quartz.png"
+        },
+        {
+          "nome": "Earth Crystal",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Níveis 1-39 das Minas e em geodos.",
+          "imagem": "earth-crystal.png"
+        },
+        {
+          "nome": "Frozen Tear",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Níveis 40-79 das Minas e em geodos.",
+          "imagem": "frozen-tear.png"
+        },
+        {
+          "nome": "Fire Quartz",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Níveis 80-120 das Minas e em geodos de magma.",
+          "imagem": "fire-quartz.png"
+        }
+      ]
+    },
+    {
+      "nome": "Adventurer's Bundle",
+      "categoria": "boiler_room",
+      "ordem": 21,
+      "descricao": "Pacote da Sala da Caldeira.",
+      "recompensa": "Small Magnet Ring",
+      "imagem": "adventurers-bundle.png",
+      "itens_necessarios": 2,
+      "itens": [
+        {
+          "nome": "Slime",
+          "quantidade": 99,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Derrubado por slimes nas Minas.",
+          "imagem": "slime.png"
+        },
+        {
+          "nome": "Bat Wing",
+          "quantidade": 10,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Derrubado por morcegos nas Minas.",
+          "imagem": "bat-wing.png"
+        },
+        {
+          "nome": "Solar Essence",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Derrubado por Fantasmas nas Minas.",
+          "imagem": "solar-essence.png"
+        },
+        {
+          "nome": "Void Essence",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Derrubado por Shadow Brutes nas Minas.",
+          "imagem": "void-essence.png"
+        }
+      ]
+    },
+    {
+      "nome": "Chef's Bundle",
+      "categoria": "bulletin_board",
+      "ordem": 22,
+      "descricao": "Pacote do Quadro de Avisos.",
+      "recompensa": "Pink Cake (3)",
+      "imagem": "chefs-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Maple Syrup",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Extraído de bordos (maple) com um Tapper.",
+          "imagem": "maple-syrup.png"
+        },
+        {
+          "nome": "Fiddlehead Fern",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Floresta Secreta durante o verão.",
+          "imagem": "fiddlehead-fern.png"
+        },
+        {
+          "nome": "Truffle",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Primavera, Verão, Outono",
+          "localizacao": "Encontrada por porcos ao pastar fora do celeiro.",
+          "imagem": "truffle.png"
+        },
+        {
+          "nome": "Poppy",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Plantação de verão.",
+          "imagem": "poppy.png"
+        },
+        {
+          "nome": "Maki Roll",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Culinária. Receita no canal de culinária da TV (Verão 21, anos ímpares).",
+          "imagem": "maki-roll.png"
+        },
+        {
+          "nome": "Fried Egg",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Culinária.",
+          "imagem": "fried-egg.png"
+        }
+      ]
+    },
+    {
+      "nome": "Dye Bundle",
+      "categoria": "bulletin_board",
+      "ordem": 23,
+      "descricao": "Pacote do Quadro de Avisos.",
+      "recompensa": "Seed Maker",
+      "imagem": "dye-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Red Mushroom",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Nas Minas ou na caverna da fazenda (opção cogumelos).",
+          "imagem": "red-mushroom.png"
+        },
+        {
+          "nome": "Sea Urchin",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Coleta no lado direito da praia, após consertar a ponte (300 de madeira).",
+          "imagem": "sea-urchin.png"
+        },
+        {
+          "nome": "Sunflower",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão, Outono",
+          "localizacao": "Plantação de verão e outono.",
+          "imagem": "sunflower.png"
+        },
+        {
+          "nome": "Duck Feather",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Produzida por patos no galinheiro.",
+          "imagem": "duck-feather.png"
+        },
+        {
+          "nome": "Aquamarine",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Em pedras e caixas nas Minas.",
+          "imagem": "aquamarine.png"
+        },
+        {
+          "nome": "Red Cabbage",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Verão",
+          "localizacao": "Plantação de verão. Sementes no Pierre a partir do ano 2 ou no Carrinho Viajante.",
+          "imagem": "red-cabbage.png"
+        }
+      ]
+    },
+    {
+      "nome": "Field Research Bundle",
+      "categoria": "bulletin_board",
+      "ordem": 24,
+      "descricao": "Pacote do Quadro de Avisos.",
+      "recompensa": "Recycling Machine",
+      "imagem": "field-research-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Purple Mushroom",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Nas Minas ou na caverna da fazenda (opção cogumelos).",
+          "imagem": "purple-mushroom.png"
+        },
+        {
+          "nome": "Nautilus Shell",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Inverno",
+          "localizacao": "Coleta na praia durante o inverno.",
+          "imagem": "nautilus-shell.png"
+        },
+        {
+          "nome": "Chub",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Lago da montanha e rios, todas as estações.",
+          "imagem": "chub.png"
+        },
+        {
+          "nome": "Frozen Geode",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Níveis 40-79 das Minas.",
+          "imagem": "frozen-geode.png"
+        }
+      ]
+    },
+    {
+      "nome": "Fodder Bundle",
+      "categoria": "bulletin_board",
+      "ordem": 25,
+      "descricao": "Pacote do Quadro de Avisos.",
+      "recompensa": "Heater",
+      "imagem": "fodder-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Apple",
+          "quantidade": 3,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Colhida de macieiras durante o outono.",
+          "imagem": "apple.png"
+        },
+        {
+          "nome": "Wheat",
+          "quantidade": 10,
+          "qualidade": "normal",
+          "estacao": "Verão, Outono",
+          "localizacao": "Plantação de verão e outono.",
+          "imagem": "wheat.png"
+        },
+        {
+          "nome": "Hay",
+          "quantidade": 10,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Comprado da Marnie no Rancho ou cortando grama com a foice (com Silo).",
+          "imagem": "hay.png"
+        }
+      ]
+    },
+    {
+      "nome": "Enchanter's Bundle",
+      "categoria": "bulletin_board",
+      "ordem": 26,
+      "descricao": "Pacote do Quadro de Avisos.",
+      "recompensa": "Gold Bar (5)",
+      "imagem": "enchanters-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Oak Resin",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Extraída de carvalhos (oak) com um Tapper.",
+          "imagem": "oak-resin.png"
+        },
+        {
+          "nome": "Pomegranate",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Outono",
+          "localizacao": "Colhida de romãzeiras durante o outono.",
+          "imagem": "pomegranate.png"
+        },
+        {
+          "nome": "Wine",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Produzido colocando frutas em um Keg.",
+          "imagem": "wine.png"
+        },
+        {
+          "nome": "Rabbit's Foot",
+          "quantidade": 1,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Derrubado por coelhos no galinheiro. Também por Serpentes na Caverna da Caveira.",
+          "imagem": "rabbits-foot.png"
+        }
+      ]
+    },
+    {
+      "nome": "2,500g Bundle",
+      "categoria": "vault",
+      "ordem": 27,
+      "descricao": "Pacote do Cofre: entregue o ouro indicado.",
+      "recompensa": "Chocolate Cake (3)",
+      "imagem": "2-500g-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Gold",
+          "quantidade": 2500,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Junte 2,500g e entregue no Cofre.",
+          "imagem": "gold.png"
+        }
+      ]
+    },
+    {
+      "nome": "5,000g Bundle",
+      "categoria": "vault",
+      "ordem": 28,
+      "descricao": "Pacote do Cofre: entregue o ouro indicado.",
+      "recompensa": "Quality Fertilizer (30)",
+      "imagem": "5-000g-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Gold",
+          "quantidade": 5000,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Junte 5,000g e entregue no Cofre.",
+          "imagem": "gold.png"
+        }
+      ]
+    },
+    {
+      "nome": "10,000g Bundle",
+      "categoria": "vault",
+      "ordem": 29,
+      "descricao": "Pacote do Cofre: entregue o ouro indicado.",
+      "recompensa": "Lightning Rod",
+      "imagem": "10-000g-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Gold",
+          "quantidade": 10000,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Junte 10,000g e entregue no Cofre.",
+          "imagem": "gold.png"
+        }
+      ]
+    },
+    {
+      "nome": "25,000g Bundle",
+      "categoria": "vault",
+      "ordem": 30,
+      "descricao": "Pacote do Cofre: entregue o ouro indicado.",
+      "recompensa": "Crystalarium",
+      "imagem": "25-000g-bundle.png",
+      "itens_necessarios": null,
+      "itens": [
+        {
+          "nome": "Gold",
+          "quantidade": 25000,
+          "qualidade": "normal",
+          "estacao": "Todas",
+          "localizacao": "Junte 25,000g e entregue no Cofre.",
+          "imagem": "gold.png"
+        }
+      ]
+    }
+  ]
+}

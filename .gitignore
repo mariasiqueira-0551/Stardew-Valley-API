@@ -1,0 +1,17 @@
+# Ambiente virtual (não vai para o GitHub)
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editores e sistema
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+
+# Observação: o db.sqlite3 NÃO está aqui de propósito.
+# Ele vai para o repositório para o professor ver os registros de teste.

@@ -1,0 +1,145 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stardew Valley · Centro Comunitário</title>
+    <link rel="icon" href="{% static 'tracker/images/interface/bundle-green.png' %}">
+    <link rel="stylesheet" href="{% static 'tracker/css/style.css' %}">
+</head>
+<body>
+    <header class="topo">
+        <div class="placa">
+            <img class="placa-icone" src="{% static 'tracker/images/interface/bundle-green.png' %}" alt="">
+            <div>
+                <h1>Centro Comunitário</h1>
+                <p class="subtitulo">Stardew Valley · Rastreador de pacotes</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="conteudo">
+        <!-- Painel geral: valores calculados pela API /api/pacotes/ -->
+        <section class="painel" aria-labelledby="titulo-resumo">
+            <h2 id="titulo-resumo" class="titulo-painel">Progresso geral</h2>
+            <div class="barra barra-grande" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="barra-geral">
+                <div class="barra-preenchida" id="barra-geral-preenchida"></div>
+                <span class="barra-texto" id="barra-geral-texto">0%</span>
+            </div>
+            <div class="estatisticas">
+                <div class="estatistica"><span class="numero" id="stat-pacotes">–</span><span class="rotulo">Pacotes concluídos</span></div>
+                <div class="estatistica"><span class="numero" id="stat-entregues">–</span><span class="rotulo">Itens entregues</span></div>
+                <div class="estatistica"><span class="numero" id="stat-coletados">–</span><span class="rotulo">Itens coletados</span></div>
+                <div class="estatistica"><span class="numero" id="stat-pendentes">–</span><span class="rotulo">Itens pendentes</span></div>
+            </div>
+        </section>
+
+        <!-- Salas (categorias) -->
+        <section aria-labelledby="titulo-salas">
+            <h2 id="titulo-salas" class="titulo-secao">Salas</h2>
+            <div class="salas" id="salas"></div>
+        </section>
+
+        <div class="colunas">
+            <!-- Pacotes e itens -->
+            <section class="coluna-principal" aria-labelledby="titulo-pacotes">
+                <div class="painel filtros">
+                    <div class="filtro-status" role="group" aria-label="Filtrar por estado">
+                        <button type="button" class="botao-filtro ativo" data-status="todos">Todos</button>
+                        <button type="button" class="botao-filtro" data-status="pendentes">Pendentes</button>
+                        <button type="button" class="botao-filtro" data-status="coletados">Coletados</button>
+                        <button type="button" class="botao-filtro" data-status="entregues">Entregues</button>
+                    </div>
+                    <div class="filtro-campos">
+                        <label>Buscar
+                            <input type="search" id="filtro-busca" placeholder="Nome do item...">
+                        </label>
+                        <label>Estação
+                            <select id="filtro-estacao">
+                                <option value="">Todas</option>
+                                {% for estacao in estacoes %}
+                                <option value="{{ estacao }}">{{ estacao }}</option>
+                                {% endfor %}
+                            </select>
+                        </label>
+                        <label>Sala
+                            <select id="filtro-categoria">
+                                <option value="">Todas</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="cabecalho-pacotes">
+                    <h2 id="titulo-pacotes" class="titulo-secao">Pacotes <span id="contagem-itens" class="contagem"></span></h2>
+                    <a href="#formulario" class="botao atalho-formulario">+ Novo item</a>
+                </div>
+                <div id="pacotes" class="pacotes" aria-live="polite"></div>
+            </section>
+
+            <!-- Formulário de cadastro/edição -->
+            <aside class="coluna-lateral">
+                <form id="formulario" class="painel formulario" novalidate>
+                    <h2 class="titulo-painel" id="titulo-formulario">Cadastrar item</h2>
+                    <input type="hidden" id="item-id">
+
+                    <label>Nome
+                        <input type="text" id="campo-nome" maxlength="100" placeholder="Ex.: Parsnip">
+                    </label>
+                    <label>Pacote
+                        <select id="campo-bundle">
+                            <option value="">Selecione...</option>
+                        </select>
+                    </label>
+                    <div class="linha-campos">
+                        <label>Quantidade
+                            <input type="number" id="campo-quantidade" min="1" placeholder="1">
+                        </label>
+                        <label>Qualidade
+                            <select id="campo-qualidade">
+                                <option value="normal">Normal</option>
+                                <option value="prata">Prata</option>
+                                <option value="ouro">Ouro</option>
+                            </select>
+                        </label>
+                    </div>
+                    <fieldset class="campo-estacoes">
+                        <legend>Estação (nenhuma marcada = todas)</legend>
+                        {% for estacao in estacoes %}
+                        <label class="opcao"><input type="checkbox" name="estacao" value="{{ estacao }}"> {{ estacao }}</label>
+                        {% endfor %}
+                    </fieldset>
+                    <label>Onde obter
+                        <input type="text" id="campo-localizacao" maxlength="200" placeholder="Ex.: Plantação de primavera.">
+                    </label>
+                    <label>Imagem (arquivo em images/items)
+                        <input type="text" id="campo-imagem" maxlength="100" placeholder="Ex.: parsnip.png">
+                    </label>
+
+                    <p id="mensagem" class="mensagem" role="alert"></p>
+
+                    <div class="acoes-formulario">
+                        <button type="submit" class="botao botao-verde" id="botao-salvar">Cadastrar</button>
+                        <button type="button" class="botao" id="botao-cancelar" hidden>Cancelar</button>
+                    </div>
+                </form>
+            </aside>
+        </div>
+    </main>
+
+    <div id="aviso" class="aviso" role="status" hidden></div>
+
+    <footer class="rodape">
+        Projeto acadêmico sem fins comerciais. Stardew Valley e seus sprites © ConcernedApe.
+        Dados: Stardew Valley Wiki e projetos de código aberto (ver README).
+    </footer>
+
+    <script>
+        // Caminho base das imagens estáticas, usado pelo JavaScript
+        const PASTA_INTERFACE = "{% static 'tracker/images/interface/' %}";
+        const PASTA_ITENS = "{% static 'tracker/images/items/' %}";
+    </script>
+    <script src="{% static 'tracker/js/app.js' %}"></script>
+</body>
+</html>
